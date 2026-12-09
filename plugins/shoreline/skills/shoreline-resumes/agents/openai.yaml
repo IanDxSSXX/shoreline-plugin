@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Tailor a resume'
+  short_description: 'Edit resume projects and manage versions'
+  default_prompt: 'Use $shoreline-resumes to tailor a copy of my resume to this job.'

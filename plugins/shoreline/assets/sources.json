@@ -1,0 +1,212 @@
+[
+  {
+    "type": "ashby",
+    "board": "openai",
+    "company": "OpenAI",
+    "id": "ashby/openai",
+    "careerURL": "https://openai.com/careers/",
+    "enabled": true
+  },
+  {
+    "type": "ashby",
+    "board": "baseten",
+    "company": "Baseten",
+    "id": "ashby/baseten",
+    "careerURL": "https://www.baseten.co/careers/",
+    "enabled": true
+  },
+  {
+    "type": "ashby",
+    "board": "decagon",
+    "company": "Decagon",
+    "id": "ashby/decagon",
+    "careerURL": "https://decagon.ai/careers",
+    "enabled": true
+  },
+  {
+    "type": "ashby",
+    "board": "replit",
+    "company": "Replit",
+    "id": "ashby/replit",
+    "careerURL": "https://replit.com/careers",
+    "enabled": true
+  },
+  {
+    "type": "ashby",
+    "board": "speak",
+    "company": "Speak",
+    "id": "ashby/speak",
+    "careerURL": "https://www.speak.com/careers",
+    "enabled": true
+  },
+  {
+    "type": "ashby",
+    "board": "linear",
+    "company": "Linear",
+    "id": "ashby/linear",
+    "careerURL": "https://linear.app/careers",
+    "enabled": true
+  },
+  {
+    "type": "ashby",
+    "board": "notion",
+    "company": "Notion",
+    "id": "ashby/notion",
+    "careerURL": "https://www.notion.com/careers",
+    "enabled": true
+  },
+  {
+    "type": "ashby",
+    "board": "cursor",
+    "company": "Cursor",
+    "id": "ashby/cursor",
+    "careerURL": "https://www.cursor.com/careers",
+    "enabled": false,
+    "note": "Career-page verification currently unavailable; reverify before enabling."
+  },
+  {
+    "type": "ashby",
+    "board": "perplexity",
+    "company": "Perplexity",
+    "id": "ashby/perplexity",
+    "careerURL": "https://www.perplexity.ai/hub/careers",
+    "enabled": false,
+    "note": "Career-page verification currently unavailable; reverify before enabling."
+  },
+  {
+    "type": "ashby",
+    "board": "ramp",
+    "company": "Ramp",
+    "id": "ashby/ramp",
+    "careerURL": "https://ramp.com/careers",
+    "enabled": true
+  },
+  {
+    "type": "greenhouse",
+    "board": "anthropic",
+    "company": "Anthropic",
+    "id": "greenhouse/anthropic",
+    "careerURL": "https://www.anthropic.com/careers",
+    "enabled": true
+  },
+  {
+    "type": "greenhouse",
+    "board": "airbnb",
+    "company": "Airbnb",
+    "id": "greenhouse/airbnb",
+    "careerURL": "https://careers.airbnb.com/",
+    "enabled": false,
+    "note": "Career-page verification currently unavailable; reverify before enabling."
+  },
+  {
+    "type": "greenhouse",
+    "board": "figma",
+    "company": "Figma",
+    "id": "greenhouse/figma",
+    "careerURL": "https://www.figma.com/careers/",
+    "enabled": true
+  },
+  {
+    "type": "greenhouse",
+    "board": "stripe",
+    "company": "Stripe",
+    "id": "greenhouse/stripe",
+    "careerURL": "https://stripe.com/jobs",
+    "enabled": false,
+    "note": "Career-page verification currently unavailable; reverify before enabling."
+  },
+  {
+    "type": "greenhouse",
+    "board": "coinbase",
+    "company": "Coinbase",
+    "id": "greenhouse/coinbase",
+    "careerURL": "https://www.coinbase.com/careers",
+    "enabled": false,
+    "note": "Career-page verification currently unavailable; reverify before enabling."
+  },
+  {
+    "type": "greenhouse",
+    "board": "robinhood",
+    "company": "Robinhood",
+    "id": "greenhouse/robinhood",
+    "careerURL": "https://careers.robinhood.com/",
+    "enabled": false,
+    "note": "Career-page verification currently unavailable; reverify before enabling."
+  },
+  {
+    "type": "greenhouse",
+    "board": "reddit",
+    "company": "Reddit",
+    "id": "greenhouse/reddit",
+    "careerURL": "https://www.redditinc.com/careers",
+    "enabled": true
+  },
+  {
+    "type": "ashby",
+    "board": "elevenlabs",
+    "company": "ElevenLabs",
+    "id": "ashby/elevenlabs",
+    "careerURL": "https://elevenlabs.io/careers",
+    "enabled": false,
+    "note": "Career-page verification currently unavailable; reverify before enabling."
+  },
+  {
+    "type": "greenhouse",
+    "board": "gusto",
+    "company": "Gusto",
+    "id": "greenhouse/gusto",
+    "careerURL": "https://gusto.com/about/careers",
+    "enabled": false,
+    "note": "Career-page verification currently unavailable; reverify before enabling."
+  },
+  {
+    "type": "ashby",
+    "board": "harvey",
+    "company": "Harvey",
+    "id": "ashby/harvey",
+    "careerURL": "https://www.harvey.ai/careers",
+    "enabled": false,
+    "note": "Career-page verification currently unavailable; reverify before enabling."
+  },
+  {
+    "type": "greenhouse",
+    "board": "mongodb",
+    "company": "MongoDB",
+    "id": "greenhouse/mongodb",
+    "careerURL": "https://www.mongodb.com/company/careers",
+    "enabled": false,
+    "note": "Career-page verification currently unavailable; reverify before enabling."
+  },
+  {
+    "id": "lever/wealthfront",
+    "type": "lever",
+    "board": "wealthfront",
+    "company": "Wealthfront",
+    "careerURL": "https://www.wealthfront.com/careers",
+    "enabled": true
+  },
+  {
+    "id": "simplify/New-Grad-Positions",
+    "type": "simplify",
+    "company": "Simplify \u00b7 New grads",
+    "careerURL": "https://github.com/SimplifyJobs/New-Grad-Positions",
+    "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json",
+    "enabled": true
+  },
+  {
+    "id": "landed/visa-sponsorship",
+    "type": "landed",
+    "company": "Landed \u00b7 Visa sponsorship",
+    "careerURL": "https://github.com/landedjobs/visa-sponsorship-tech-jobs",
+    "url": "https://raw.githubusercontent.com/landedjobs/visa-sponsorship-tech-jobs/main/jobs.json",
+    "enabled": true
+  },
+  {
+    "id": "hn/who-is-hiring",
+    "type": "hn",
+    "company": "Hacker News \u00b7 Who is hiring",
+    "careerURL": "https://news.ycombinator.com/submitted?id=whoishiring",
+    "url": "https://hacker-news.firebaseio.com/v0/user/whoishiring.json",
+    "enabled": false
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "shoreline-tools",
+  "interface": { "displayName": "Shoreline" },
+  "plugins": [
+    {
+      "name": "shoreline",
+      "source": { "source": "local", "path": "./plugins/shoreline" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Find opportunities'
+  short_description: 'Collect jobs and review relevant matches'
+  default_prompt: 'Use $shoreline-jobs to find roles matching my preferences.'

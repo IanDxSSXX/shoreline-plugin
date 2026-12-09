@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Set up Shoreline'
+  short_description: 'Create a local job-search workspace'
+  default_prompt: 'Use $shoreline-setup to create my job-search workspace.'

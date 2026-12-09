@@ -1,0 +1,14 @@
+{
+  "name": "shoreline",
+  "version": "0.1.0",
+  "description": "Find jobs, review matches, and tailor LaTeX resumes in your own workspace.",
+  "author": { "name": "One More App" },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Shoreline",
+    "shortDescription": "Jobs and resumes in your workspace",
+    "brandColor": "#536b85",
+    "category": "Productivity"
+  }
+}
