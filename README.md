@@ -13,7 +13,7 @@ codex plugin add shoreline@shoreline-tools
 
 Restart the Codex conversation, then ask:
 
-> Use $shoreline-setup to create ~/Documents/job-search. I want backend engineering jobs in the Bay Area. Collect jobs every morning at 9. Do not run scheduled AI yet.
+> Use $shoreline-setup to create ~/Developer/job-search. I want backend engineering jobs in the Bay Area. Collect jobs every morning at 9. Do not run scheduled AI yet.
 
 The setup skill installs pinned npm dependencies and initializes a separate workspace. Open that workspace in VS Code. It includes project-local `.agents/skills`, so it remains usable when the extension does not expose repo marketplace plugins. Invoke `$shoreline-jobs` or `$shoreline-resumes` in the Codex extension. If the installed plugin is not discoverable in your VS Code version, use the local checkout method below once to create the workspace; the project skills are then present in the folder itself.
 
@@ -23,8 +23,8 @@ The setup skill installs pinned npm dependencies and initializes a separate work
 git clone https://github.com/IanDxSSXX/shoreline-plugin.git
 cd shoreline-plugin
 npm ci --prefix plugins/shoreline --ignore-scripts --no-audit --no-fund
-node plugins/shoreline/scripts/shoreline.mjs init --workspace ~/Documents/job-search
-code ~/Documents/job-search
+node plugins/shoreline/scripts/shoreline.mjs init --workspace ~/Developer/job-search
+code ~/Developer/job-search
 ```
 
 Then tell Codex what jobs you want. Your brief is stored in `profile/preferences.md`; confirmed career facts are in `profile/experience.md`. Nothing uploads your workspace or syncs your resumes to a Shoreline server. Matching sends the configured brief, confirmed experience and selected job text to your locally authenticated Codex provider. Normal Codex usage limits apply.
@@ -66,7 +66,7 @@ Multi-file Overleaf projects retain nested files, styles, images and fonts. Ambi
 ./shoreline schedule remove
 ```
 
-The first enable runs once immediately to catch up, then at the chosen local time. **Collection alone uses no AI.** Add `--ai` to explicitly enable matching of new/changed jobs after each daily collection. It processes at most 40 jobs per run by default; remaining jobs stay visibly unreviewed. Change the cap/batch size in `.shoreline/config.json` or run more manual batches. There is no model polling or infinite agent loop. Sleep/offline time may delay collection; launchd coalesces wake-time events and the next login checks whether work is due. A failed attempt is recorded; `refresh` retries immediately, otherwise the next scheduled period retries.
+The first enable runs once immediately to catch up, then at the chosen local time. On macOS, prefer `~/Developer/job-search`; protected folders or external volumes can prevent a LaunchAgent from opening the workspace. `schedule status` reports the OS process state and last exit code. **Collection alone uses no AI.** Add `--ai` to explicitly enable matching of new/changed jobs after each daily collection. It processes at most 40 jobs per run by default; remaining jobs stay visibly unreviewed. Change the cap/batch size in `.shoreline/config.json` or run more manual batches. There is no model polling or infinite agent loop. Sleep/offline time may delay collection; launchd coalesces wake-time events and the next login checks whether work is due. A failed attempt is recorded; `refresh` retries immediately, otherwise the next scheduled period retries.
 
 The LaunchAgent references a runtime snapshot in your workspace, not a disposable plugin cache. Removing the plugin doesn't stop that timer or delete your files. Use `schedule remove` before uninstalling if you want it stopped.
 

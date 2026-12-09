@@ -119,9 +119,10 @@ async function main() {
       }
     if (typeof checks.codex === 'string')
       try {
-        checks.codexLogin = (
-          await run(checks.codex, ['login', 'status'], { timeout: 10000 })
-        ).stdout.trim();
+        const login = await run(checks.codex, ['login', 'status'], {
+          timeout: 10000,
+        });
+        checks.codexLogin = (login.stdout || login.stderr).trim();
       } catch (e) {
         checks.codexLogin = e.message;
       }

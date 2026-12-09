@@ -29,18 +29,31 @@ export function plist(ws, { time = '09:00', ai = false } = {}) {
 export function scheduleStatus(ws) {
   const file = path.join(ws.state, 'schedule.json'),
     config = fs.existsSync(file) ? json(file) : { enabled: false };
-  let loaded = false;
+  let loaded = false,
+    processState = null,
+    lastExitCode = null;
   if (process.platform === 'darwin')
     try {
-      system('/bin/launchctl', [
+      const output = system('/bin/launchctl', [
         'print',
         `gui/${process.getuid()}/${scheduleID(ws)}`,
       ]);
       loaded = true;
+      processState = output.match(/\n\s*state = ([^\n]+)/)?.[1] || null;
+      const exit = output.match(/last exit code = (\d+)/)?.[1];
+      lastExitCode = exit === undefined ? null : Number(exit);
     } catch {}
   return {
     ...config,
     loaded,
+    processState,
+    lastExitCode,
+    ...(lastExitCode === 78
+      ? {
+          error:
+            'launchd could not open the workspace or log paths. Use a workspace under ~/Developer, or resolve its macOS file-access permissions.',
+        }
+      : {}),
     label: scheduleID(ws),
     timezone: Intl.DateTimeFormat().resolvedOptions().timeZone,
   };
