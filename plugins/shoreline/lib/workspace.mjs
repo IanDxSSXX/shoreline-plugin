@@ -55,6 +55,7 @@ export function installRuntime(root) {
       'skills',
       'package.json',
       'package-lock.json',
+      'LICENSE',
       'node_modules',
     ]) {
       const source = path.join(ROOT, name);

@@ -186,7 +186,9 @@ async function main() {
           });
         try {
           const collected = await collect(ws, db, {
-            force: o.force,
+            // A due calendar run must fetch today's postings even if a manual
+            // collection happened yesterday evening (less than 24 hours ago).
+            force: cmd === 'worker' || o.force,
             source: o.source,
             progress,
           });

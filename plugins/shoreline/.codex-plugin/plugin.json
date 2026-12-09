@@ -1,8 +1,10 @@
 {
   "name": "shoreline",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find jobs, review matches, and tailor LaTeX resumes in your own workspace.",
-  "author": { "name": "One More App" },
+  "author": {
+    "name": "One More App"
+  },
   "license": "MIT",
   "skills": "./skills/",
   "interface": {

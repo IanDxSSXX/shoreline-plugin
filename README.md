@@ -7,7 +7,7 @@ A local job-search workspace for Codex in VS Code. Collect jobs, review matches 
 Requirements: **Node.js 24+**, npm, a current [Codex CLI](https://learn.chatgpt.com/docs/developer-commands?surface=cli) with `codex plugin`, and the Codex extension in VS Code. Resume ZIP import needs Python 3; PDF compilation needs [Tectonic](https://tectonic-typesetting.github.io/); source diffs need Git. macOS is the supported platform for managed scheduling. This is a repo-distributed plugin, not a listing in the public OpenAI directory.
 
 ```sh
-codex plugin marketplace add IanDxSSXX/shoreline-plugin --ref v0.1.0
+codex plugin marketplace add IanDxSSXX/shoreline-plugin --ref v0.1.1
 codex plugin add shoreline@shoreline-tools
 ```
 
@@ -108,7 +108,7 @@ The agent queries jobs by ID/search rather than loading the catalog into context
 - Community adapters: Simplify new-grad listings, Landed's sponsorship-oriented list, and optionally HN Who is hiring (off initially due to request volume). Community entries do **not** prove employer sponsorship. HN discovers current threads from the publisher, not a hard-coded month. These public sources may change, fail or impose restrictions; the plugin does not bypass login, CAPTCHAs or access controls.
 - Stable IDs derive from canonical posting URLs; repeated imports deduplicate and preserve source attribution. Missing postings close only after two complete daily observations. Failed or malformed snapshots leave prior jobs intact.
 - Each match is cached by job-content hash + preferences/experience hash + configured model + prompt version. Changing the brief reuses the collected jobs. Changing a JD invalidates only that job's match. Pending jobs are ordered by a lexical relevance heuristic before bounded AI batches; this prioritizes review without excluding the remainder. Pending, possible and rejected results remain distinguishable.
-- Sources are refreshed daily by default. `collect --force` refreshes on demand. `status` exposes source errors, run records and recorded token usage when Codex reports it. No quota percentage is fabricated.
+- Due calendar runs fetch a fresh snapshot even when a manual collection occurred within the previous 24 hours. Manual collection uses the 24-hour cache by default. `collect --force` refreshes on demand. `status` exposes source errors, run records and recorded token usage when Codex reports it. No quota percentage is fabricated.
 - A worker lock prevents overlapping mutations. Writes use transactions/atomic replacement. Last-good HTML/PDF/cache survives failed operations. Keep backups of the workspace; snapshots are local, not an off-device backup.
 
 ## Updates and uninstall
